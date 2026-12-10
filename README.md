@@ -2,7 +2,7 @@
 
 An AI-powered web application designed to protect students and job seekers from fraudulent internship offers, upfront fee scams, and recruiter impersonation. By combining an instant client-side rule engine with the **Google Gemini API**, the application evaluates offer letters, emails, and WhatsApp messages to generate a **0–100 Risk Score**, quote exact red flags, and provide an actionable verification checklist.
 
-🔗 **Live Demo:** https://fake-internship-offer-analyzer.vercel.app  
+🔗 **Live Demo:** https://fake-internship-offer-analyzer-3p6b.vercel.app/  
 📂 **GitHub Repository:** https://github.com/shaikashik1611-gif/fake-internship-offer-analyzer
 
 ---
